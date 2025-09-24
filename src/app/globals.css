@@ -40,3 +40,12 @@ a {
     color-scheme: dark;
   }
 }
+
+.selector::-webkit-scrollbar {
+  display: none;
+}
+
+/* For Firefox */
+.selector {
+  scrollbar-width: none;
+}
